@@ -2,6 +2,9 @@
 
 > 지식 그래프로 추천 근거를 구조화하고, ChatGPT로 유저 친화적 설명을 제공하는 Streamlit 데모.
 
+## 데모
+![데모](https://github.com/user-attachments/assets/dea5c672-c1dd-4cdc-a1d9-7a1ee89483dd)
+
 ---
 
 ## 설계 의도
